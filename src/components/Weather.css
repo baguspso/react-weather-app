@@ -1,0 +1,11 @@
+.main-container {
+    padding: 20px;
+    height: 40rem;
+    width: 30rem;
+    border: none;
+    background-color: cornflowerblue;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+}

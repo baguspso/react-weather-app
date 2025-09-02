@@ -1,0 +1,57 @@
+.card-container {
+    padding: 10px;
+    height: 100%;
+    width: 100%;
+    background-color: hsl(0, 0%, 10%);
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-container span {
+    height: 20%;
+    text-align: center;
+    align-content: center;
+}
+
+#message {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    background: linear-gradient(0deg, hsl(270, 100%, 50%), hsl(315, 100%, 50%));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#city {
+    font-size: 3rem;
+    font-weight: bold;
+    background: linear-gradient(0deg, hsl(200, 100%, 50%), hsl(80, 100%, 50%));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#temperature {
+    font-size: 2rem;
+    font-weight: bold;
+    color: hsl(0, 0%, 90%);
+}
+
+#humidity {
+    font-size: 1.5rem;
+    color: hsl(0, 0%, 90%);
+}
+
+#main {
+    height: 5%;
+    font-size: 1em;
+    color: hsl(0, 0%, 90%);
+}
+
+#description {
+    font-size: 1.5rem;
+    color: hsl(0, 0%, 90%);
+}

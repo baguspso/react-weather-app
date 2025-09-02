@@ -1,0 +1,39 @@
+.container {
+    height: 4rem;
+    width: 100%;
+    border: none;
+    background-color: hsl(0, 0%, 70%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container input {
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 2.5rem;
+    width: 75%;
+    font-size: 1.4em;
+    color: hsl(0, 0%, 10%);
+    border: none;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+}
+
+.container button {
+    height: 2.5rem;
+    width: 20%;
+    color: hsl(0, 0%, 90%);
+    background-color: hsl(200, 100%, 50%);
+    border: none;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    display: flex;
+    justify-content: center;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.container button:hover {
+    background-color: hsl(200, 100%, 60%);
+}
