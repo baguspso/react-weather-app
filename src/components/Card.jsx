@@ -12,12 +12,25 @@ function Card({ weatherData }) {
         );
     }
 
+    function getCurrentTime() {
+        const currentTime = new Date();
+        const date = String(currentTime.getDate()).padStart(2, '0');
+        const month = String(currentTime.getMonth() + 1).padStart(2, '0');
+        const year = currentTime.getFullYear();
+        const hour = String(currentTime.getHours()).padStart(2, '0');
+        const minutes = String(currentTime.getMinutes()).padStart(2, '0');
+        return `${date}/${month}/${year} ${hour}:${minutes}`;
+    }
+
     const convertTemp = (weatherData.main.temp - 273.15).toFixed(1);
+    const coordinate = `Lon : ${weatherData.coord.lon} / Lat : ${weatherData.coord.lat}`;
 
     return(
         <>
             <div className='card-container'>
-                <span id='city'>{weatherData.name}</span>
+                <span id='city'>{`${weatherData.name}, ${weatherData.sys.country}`}</span>
+                <span id='time'>{getCurrentTime()}</span>
+                <span id='coordinate'>{coordinate}</span>
                 <br/>
                 <span id='temperature'>{`${convertTemp}°C`}</span>
                 <span id='humidity'>{`Humidity : ${weatherData.main.humidity}%`}</span>

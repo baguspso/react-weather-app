@@ -1,16 +1,16 @@
 .card-container {
-    padding: 10px;
+    padding: 30px;
     height: 100%;
     width: 100%;
-    background-color: hsl(0, 0%, 10%);
+    background-color: hsl(0, 0%, 20%);
     border: none;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 30px;
 }
 
 .card-container span {
-    height: 20%;
+    height: 10%;
     text-align: center;
     align-content: center;
 }
@@ -26,16 +26,28 @@
 }
 
 #city {
+    height: 15%;
     font-size: 3rem;
     font-weight: bold;
-    background: linear-gradient(0deg, hsl(200, 100%, 50%), hsl(80, 100%, 50%));
+    background: linear-gradient(0deg, hsl(200, 100%, 50%), hsl(100, 100%, 50%));
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
+#time {
+    height: 5%;
+    font-weight: bold;
+    color: hsl(200, 100%, 50%);
+}
+
+#coordinate {
+    height: 5%;
+    color: hsl(0, 0%, 90%);
+}
+
 #temperature {
-    font-size: 2rem;
+    font-size: 3rem;
     font-weight: bold;
     color: hsl(0, 0%, 90%);
 }
@@ -47,11 +59,12 @@
 
 #main {
     height: 5%;
-    font-size: 1em;
+    font-size: 1.5em;
     color: hsl(0, 0%, 90%);
 }
 
 #description {
     font-size: 1.5rem;
     color: hsl(0, 0%, 90%);
+    text-transform: capitalize;
 }

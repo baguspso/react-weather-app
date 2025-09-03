@@ -13,12 +13,12 @@ function Weather() {
         if(!city) {
             return;
         }
-        fetchData();
+        fetchData(city);
     }, [city]);
 
-    const fetchData = async () => {
+    const fetchData = async (cityName) => {
         try {
-            const response = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${ApiKey}`);
+            const response = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${cityName}&appid=${ApiKey}`);
             
             if(!response.ok) {
                 throw new Error('Network response was not ok!');
