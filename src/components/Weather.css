@@ -1,6 +1,6 @@
 .main-container {
     padding: 20px;
-    height: 40rem;
+    height: auto;
     width: 30rem;
     border: none;
     background-color: hsl(0, 0%, 10%);

@@ -22,6 +22,10 @@ function Card({ weatherData }) {
         return `${date}/${month}/${year} ${hour}:${minutes}`;
     }
 
+    function getImage(icon) {
+        return `https://openweathermap.org/img/wn/${icon}@2x.png`;
+    }
+
     const convertTemp = (weatherData.main.temp - 273.15).toFixed(1);
     const coordinate = `Lon : ${weatherData.coord.lon} / Lat : ${weatherData.coord.lat}`;
 
@@ -31,7 +35,7 @@ function Card({ weatherData }) {
                 <span id='city'>{`${weatherData.name}, ${weatherData.sys.country}`}</span>
                 <span id='time'>{getCurrentTime()}</span>
                 <span id='coordinate'>{coordinate}</span>
-                <br/>
+                <img src={getImage(weatherData.weather[0].icon)} alt={`${weatherData.weather[0].description} image`} id='image'/>
                 <span id='temperature'>{`${convertTemp}°C`}</span>
                 <span id='humidity'>{`Humidity : ${weatherData.main.humidity}%`}</span>
                 <span id='main'>{weatherData.weather[0].main}</span>
