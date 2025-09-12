@@ -15,3 +15,5 @@ export const ApiKey = 'paste api key disini';
 
 9. Pastikan Api Key berada didalam tanda kutip ''.
 10. Save file tersebut.
+
+![Screenshot image](./public/screenshots/weather-app-screenshot.png)
